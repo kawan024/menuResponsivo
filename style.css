@@ -32,5 +32,19 @@ nav a{
 }
 
 nav a:houver{
-    color: rgb(1, 136, 255);
+    color: rgb(0, 247, 255);
+}
+
+
+@media(max-width:768px){
+    header{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul{
+        flex-direction: column;
+        align-items: center;
+        font-size: 22px;
+    }
 }
