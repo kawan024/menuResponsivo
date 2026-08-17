@@ -29,5 +29,27 @@
             a grande paixão desse hobby está em reviver a experiência original de ligar esses equipamentos, celebrando a engenharia que pavimentou o caminho para a informática moderna.</p>
     </main>
     
+<script src="script.js"></script>
+const aumentar = document.getElementById("aumentar");
+const diminuir = document.getElementById("diminuir");
+
+TamanhoFonte = 16;
+
+const corpo = document.body;
+
+
+aumentar.addEventListener("click", function(){
+    tamanhoFonte += 2;
+    corpo.style.fontSize = tamanhoFonte + "px";
+});
+
+
+
+diminuir.addEventListener("click", function(){
+    if(tamanhoFonte > 10){
+        tamanhoFonte -= 2;
+        corpo.style.fontSize = tamanhoFonte + "px";
+    }
+});
 </body>
 </html>
