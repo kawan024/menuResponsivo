@@ -6,6 +6,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hardware para colecionadores</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        /* Garante que os marcadores da lista e espaçamentos fiquem visíveis */
+        #produtos ul {
+            list-style-type: disc;
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+        #produtos li {
+            margin-bottom: 6px;
+        }
+        #produtos h3 {
+            margin-top: 15px;
+            margin-bottom: 10px;
+        }
+    </style>
 </head>
 
 <body>
@@ -13,7 +28,6 @@
     <header>
         <h1>Hardware para colecionadores</h1>
 
-        <!-- Botões movidos para o cabeçalho -->
         <div class="acessibilidade">
             <button id="aumentar">A+</button>
             <button id="diminuir">A-</button>
@@ -21,36 +35,84 @@
 
         <nav>
             <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">Produtos</a></li>
-                <li><a href="#">Contato</a></li>
+                <li><a href="#home" onclick="mostrarSecao('home')">Home</a></li>
+                <li><a href="#produtos" onclick="mostrarSecao('produtos')">Produtos</a></li>
+                <li><a href="#contato" onclick="mostrarSecao('contato')">Contato</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <h1>Hardware para colecionadores</h1>
+        <!-- SEÇÃO HOME -->
+        <section id="home" class="secao">
+            <h1>Hardware para colecionadores</h1>
+            <p>
+                O universo do hardware para colecionadores vai muito além da simples busca por peças antigas.
+                É uma verdadeira jornada pela história e evolução da tecnologia. Entusiastas e retrocomputadores
+                dedicam-se a garimpar placas de vídeo lendárias, processadores raros, placas-mãe de edições
+                limitadas e componentes de época que marcaram gerações. Para esse público, cada circuito e chip
+                carrega um valor sentimental e histórico inestimável, transformando o ato de montar ou expor
+                uma máquina clássica em uma forma de preservação da memória tecnológica.
+            </p>
+            <p>
+                Além da nostalgia, o colecionismo de hardware exige um olhar atento ao estado de conservação
+                e ao funcionamento de cada item. Manter componentes operacionais após décadas envolve processos
+                minuciosos de manutenção, troca de capacitores e testes de estabilidade em sistemas operacionais
+                legados. Mais do que exibir peças em prateleiras, a grande paixão desse hobby está em reviver
+                a experiência original de ligar esses equipamentos, celebrando a engenharia que pavimentou
+                o caminho para a informática moderna.
+            </p>
+        </section>
 
-        <p>
-            O universo do hardware para colecionadores vai muito além da simples busca por peças antigas.
-            É uma verdadeira jornada pela história e evolução da tecnologia. Entusiastas e retrocomputadores
-            dedicam-se a garimpar placas de vídeo lendárias, processadores raros, placas-mãe de edições
-            limitadas e componentes de época que marcaram gerações. Para esse público, cada circuito e chip
-            carrega um valor sentimental e histórico inestimável, transformando o ato de montar ou expor
-            uma máquina clássica em uma forma de preservação da memória tecnológica.
-        </p>
+        <!-- SEÇÃO PRODUTOS -->
+        <section id="produtos" class="secao" style="display: none;">
+            <h2>Catálogo de Peças Raras</h2>
 
-        <p>
-            Além da nostalgia, o colecionismo de hardware exige um olhar atento ao estado de conservação
-            e ao funcionamento de cada item. Manter componentes operacionais após décadas envolve processos
-            minuciosos de manutenção, troca de capacitores e testes de estabilidade em sistemas operacionais
-            legados. Mais do que exibir peças em prateleiras, a grande paixão desse hobby está em reviver
-            a experiência original de ligar esses equipamentos, celebrando a engenharia que pavimentou
-            o caminho para a informática moderna.
-        </p>
+            <h3>Placas de Vídeo</h3>
+            <ul>
+                <li>Placa de Vídeo 3dfx Voodoo3 3000 AGP</li>
+                <li>NVIDIA GeForce 256 DDR</li>
+                <li>ATI Radeon 9700 Pro</li>
+            </ul>
+
+            <h3>Processadores</h3>
+            <ul>
+                <li>Processador Intel Pentium II SECC (Slot 1)</li>
+                <li>AMD Athlon Thunderbird 1GHz</li>
+                <li>Intel Pentium III Coppermine</li>
+            </ul>
+
+            <h3>Placas-Mãe</h3>
+            <ul>
+                <li>Placa-mãe ASUS P2B (Slot 1)</li>
+                <li>Abit IP35 Pro</li>
+                <li>PCChips M748LMR</li>
+            </ul>
+        </section>
+
+        <!-- SEÇÃO CONTATO -->
+        <section id="contato" class="secao" style="display: none;">
+            <h2>Entre em Contato</h2>
+            <form action="https://formsubmit.co/kawan.rodrigues.santos@escola.pr.gov.br" method="POST">
+                <label for="nome">Nome:</label><br>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" required><br><br>
+
+                <label for="mensagem">Mensagem:</label><br>
+                <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem" required></textarea><br><br>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
     </main>
 
     <script src="script.js"></script>
+    <script>
+        function mostrarSecao(id) {
+            const secoes = document.querySelectorAll('.secao');
+            secoes.forEach(secao => secao.style.display = 'none');
+            document.getElementById(id).style.display = 'block';
+        }
+    </script>
 
 </body>
 
