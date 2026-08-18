@@ -1,48 +1,74 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-body{
+body {
     font-family: sans-serif;
 }
 
-header{
+header {
     background-color: rgb(0, 0, 0);
     color: beige;
 
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    gap: 20px;
 
     padding: 15px 30px;
 }
 
-nav ul{
+/* Estilização dos botões de acessibilidade */
+.acessibilidade {
+    display: flex;
+    gap: 8px;
+    margin-left: auto; /* Empurra os botões e o menu para o canto direito */
+}
+
+.acessibilidade button {
+    background-color: rgb(250, 246, 246);
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 6px 12px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.acessibilidade button:hover {
+    background-color: rgb(0, 247, 255);
+    color: rgb(0, 0, 0);
+}
+
+nav ul {
     list-style: none;
     display: flex;
     gap: 20px;
 }
 
-nav a{
-    color:rgb(250, 246, 246);
+nav a {
+    color: rgb(250, 246, 246);
     text-decoration: none;
     font-weight: bolder;
 }
 
-nav a:houver{
+nav a:hover {
     color: rgb(0, 247, 255);
 }
 
-
-@media(max-width:768px){
-    header{
+@media(max-width: 768px) {
+    header {
         flex-direction: column;
         gap: 15px;
     }
 
-    nav ul{
+    .acessibilidade {
+        margin-left: 0; /* Centraliza novamente na versão mobile */
+    }
+
+    nav ul {
         flex-direction: column;
         align-items: center;
         font-size: 22px;
