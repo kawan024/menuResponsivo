@@ -1,55 +1,58 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hardware para coleciodores</title>
+
+    <title>Hardware para colecionadores</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
     <header>
-        <h1> Hardware para coleciodores </h1>
+        <h1>Hardware para colecionadores</h1>
+
         <nav>
             <ul>
-                <li> <a href="#"> Home </a> </li>
-                <li> <a href="#"> Produtos </a> </li>
-                <li> <a href="#"> Contato </a> </li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Produtos</a></li>
+                <li><a href="#">Contato</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <h1>Hardware para coleciodores</h1>
-        <p>O universo do hardware para colecionadores vai muito além da simples busca por peças antigas. 
-            é uma verdadeira jornada pela história e evolução da tecnologia. Entusiastas e retrocomputadores dedicam-se a garimpar placas de vídeo lendárias 
-            processadores raros, placas-mãe de edições limitadas e componentes de época que marcaram gerações. Para esse público, cada circuito e chip carrega um valor sentimental e histórico inestimável, 
-            transformando o ato de montar ou expor uma máquina clássica em uma forma de preservação da memória tecnológica.</p>
-        <p>Além da nostalgia, o colecionismo de hardware exige um olhar atento ao estado de conservação e ao funcionamento de cada item. 
-            Manter componentes operacionais após décadas envolve processos minuciosos de manutenção, troca de capacitores e testes de estabilidade em sistemas operacionais legados. Mais do que exibir peças em prateleiras, 
-            a grande paixão desse hobby está em reviver a experiência original de ligar esses equipamentos, celebrando a engenharia que pavimentou o caminho para a informática moderna.</p>
+        <h1>Hardware para colecionadores</h1>
+
+        <p>
+            O universo do hardware para colecionadores vai muito além da simples busca por peças antigas.
+            É uma verdadeira jornada pela história e evolução da tecnologia. Entusiastas e retrocomputadores
+            dedicam-se a garimpar placas de vídeo lendárias, processadores raros, placas-mãe de edições
+            limitadas e componentes de época que marcaram gerações. Para esse público, cada circuito e chip
+            carrega um valor sentimental e histórico inestimável, transformando o ato de montar ou expor
+            uma máquina clássica em uma forma de preservação da memória tecnológica.
+        </p>
+
+        <p>
+            Além da nostalgia, o colecionismo de hardware exige um olhar atento ao estado de conservação
+            e ao funcionamento de cada item. Manter componentes operacionais após décadas envolve processos
+            minuciosos de manutenção, troca de capacitores e testes de estabilidade em sistemas operacionais
+            legados. Mais do que exibir peças em prateleiras, a grande paixão desse hobby está em reviver
+            a experiência original de ligar esses equipamentos, celebrando a engenharia que pavimentou
+            o caminho para a informática moderna.
+        </p>
     </main>
-    
-<script src="script.js"></script>
-const aumentar = document.getElementById("aumentar");
-const diminuir = document.getElementById("diminuir");
 
-TamanhoFonte = 16;
+    <div class="acessibilidade">
+        <button id="aumentar">A+</button>
+        <button id="diminuir">A-</button>
+    </div>
 
-const corpo = document.body;
+    <script src="script.js"></script>
 
-
-aumentar.addEventListener("click", function(){
-    tamanhoFonte += 2;
-    corpo.style.fontSize = tamanhoFonte + "px";
-});
-
-
-
-diminuir.addEventListener("click", function(){
-    if(tamanhoFonte > 10){
-        tamanhoFonte -= 2;
-        corpo.style.fontSize = tamanhoFonte + "px";
-    }
-});
 </body>
+
 </html>
