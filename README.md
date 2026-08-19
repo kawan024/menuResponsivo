@@ -1,2 +1,2 @@
 # menuResponsivo
-sobre o menu ressonsivo 
+sobre o menu Responsivo
